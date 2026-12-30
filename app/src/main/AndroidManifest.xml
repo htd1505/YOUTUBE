@@ -1,18 +1,9 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <uses-permission android:name="android.permission.INTERNET" />
-    <application
-        android:theme="@style/AppTheme"
-        android:label="Video Hub"
-        android:usesCleartextTraffic="false"
-        android:hardwareAccelerated="true">
-        <activity
-            android:name=".MainActivity"
-            android:exported="true"
-            android:configChanges="orientation|screenSize|keyboardHidden">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity>
-    </application>
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://android.com">
+ <uses-permission android:name="android.permission.INTERNET" />
+ <application android:label="YOUTUBE" android:theme="@style/Theme.AppCompat.NoActionBar" android:usesCleartextTraffic="true">
+  <activity android:name=".MainActivity" android:configChanges="orientation|screenSize|keyboardHidden" android:exported="true">
+   <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.CATEGORY_LAUNCHER" /></intent-filter>
+  </activity>
+ </application>
 </manifest>
